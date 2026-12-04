@@ -1,16 +1,22 @@
-## Hi there 👋
+<h1 align="center">Hey, I'm Luigi</h1>
 
-<!--
-**Gigiutis/Gigiutis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">I build small hardware projects, bots, and tools.</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/Gigiutis?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-See_my_repos-161b22?style=for-the-badge&amp;logo=github" alt="See my GitHub repositories">
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+
+**Pico 2 W room monitor** — A Rust project that reads temperature and humidity from a BME280 and displays them on an OLED. I'm working on adding Wi-Fi alerts.
+
+**Roblox status bot** — A Python bot that watches for status changes and sends Discord alerts.
+
+## Tools I use
+
+![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=FFD343)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-161b22?style=flat-square&logo=raspberrypi&logoColor=CF5576)
+![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=FCC624)
