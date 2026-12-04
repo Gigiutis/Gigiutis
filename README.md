@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Luigi</h1>
+<h1 align="center">Hey, I'm Gigiutis</h1>
 
 <p align="center">I build small hardware projects, bots, and tools.</p>
 
@@ -10,9 +10,8 @@
 
 ## What I'm building
 
-**Pico 2 W room monitor** — A Rust project that reads temperature and humidity from a BME280 and displays them on an OLED. I'm working on adding Wi-Fi alerts.
-
-**Roblox status bot** — A Python bot that watches for status changes and sends Discord alerts.
+**Pico 2 W room monitor** 
+**Roblox status bot**
 
 ## Tools I use
 
