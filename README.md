@@ -8,11 +8,6 @@
   </a>
 </p>
 
-## What I'm building
-
-**Pico 2 W room monitor** 
-**Roblox status bot**
-
 ## Tools I use
 
 ![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=white)
